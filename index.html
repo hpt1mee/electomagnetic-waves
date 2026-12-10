@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Электромагнитные колебания и волны</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="wrap">
+    <a class="logo" href="#home">∿ WAVE LAB</a>
+    <nav aria-label="Разделы сайта"><a href="#theory">Теория</a><a href="#experiment">Эксперимент</a><a href="#examples">Применение</a></nav>
+    <span class="tag">ФИЗИКА · ШКОЛЬНЫЙ ПРОЕКТ</span>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home">
+      <div>
+        <p class="eyebrow">НЕВИДИМЫЕ ВОЛНЫ. РЕАЛЬНЫЙ МИР.</p>
+        <h1>Электромагнитные<br><span>колебания и волны.</span></h1>
+        <p class="intro">От света лампы до сигнала Wi-Fi — вокруг нас постоянно распространяются электромагнитные волны. Разберёмся, как они устроены.</p>
+        <a class="button" href="#experiment">Исследовать волну <span>↗</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit"></div><div class="orbit second"></div>
+        <svg viewBox="0 0 400 240"><path d="M0 120 C25 15 75 15 100 120 S175 225 200 120 S275 15 300 120 S375 225 400 120" class="purple-wave"/><path d="M0 120 C25 65 75 65 100 120 S175 175 200 120 S275 65 300 120 S375 175 400 120" class="blue-wave"/><line x1="0" y1="120" x2="400" y2="120"/></svg>
+        <span class="art-label">ЭНЕРГИЯ В ДВИЖЕНИИ</span>
+      </div>
+    </section>
+
+    <section class="stats wrap" aria-label="Основные свойства">
+      <div><strong>≈ 300 000 км/с</strong><span>скорость света в вакууме</span></div>
+      <div><strong>Не нужна среда</strong><span>волны распространяются и в вакууме</span></div>
+      <div><strong>От радио до гамма</strong><span>единая электромагнитная природа</span></div>
+    </section>
+
+    <section class="wrap section" id="theory">
+      <p class="eyebrow">01 / ОСНОВЫ</p><h2>Сначала колебания. Затем волны.</h2>
+      <div class="cards">
+        <article class="card"><span class="number">01</span><h3>Что такое колебания?</h3><p>Это изменения заряда, силы тока, электрического и магнитного полей, которые повторяются во времени.</p><p>Пример — идеальный колебательный контур из конденсатора и катушки. Энергия переходит из электрического поля конденсатора в магнитное поле катушки и обратно.</p><div class="formula">T = 2π√(LC)</div><small>Формула Томсона для идеального LC-контура. L — индуктивность, C — ёмкость.</small></article>
+        <article class="card"><span class="number">02</span><h3>Что такое волна?</h3><p>Это распространяющееся в пространстве электромагнитное возмущение. Волна переносит энергию.</p><p>В плоской электромагнитной волне электрическое и магнитное поля колеблются перпендикулярно друг другу и направлению распространения. Такая волна — поперечная.</p><div class="formula">λ = c / f</div><small>В вакууме: λ — длина волны, c — скорость света, f — частота.</small></article>
+      </div>
+      <div class="terms"><p><strong>Период T</strong><span>Время одного полного колебания. Измеряется в секундах.</span></p><p><strong>Частота f</strong><span>Число колебаний за секунду. Измеряется в герцах. f = 1/T.</span></p><p><strong>Длина волны λ</strong><span>Расстояние между ближайшими точками с одинаковой фазой, например соседними гребнями.</span></p></div>
+    </section>
+
+    <section class="wrap experiment section" id="experiment">
+      <div class="experiment-heading"><div><p class="eyebrow">02 / ПОПРОБУЙ САМ</p><h2>Управляй частотой.</h2></div><span class="badge">МОДЕЛЬ В ВАКУУМЕ</span></div>
+      <p class="muted">Перемещай ползунок и наблюдай: чем выше частота, тем короче волна.</p>
+      <div class="graph">
+        <span class="graph-label">E — проекция электрического поля</span>
+        <svg id="wave-graph" viewBox="0 0 720 200" role="img" aria-labelledby="graph-title"><title id="graph-title">Профиль электрического поля волны на участке 12 метров в фиксированный момент времени</title><line x1="0" y1="100" x2="720" y2="100"/><path id="wave-path" d="M0 100"/></svg>
+        <div class="axis"><span>0 м</span><span>6 м</span><span>12 м → расстояние</span></div>
+      </div>
+      <div class="controls"><div class="slider-box"><label for="frequency">Частота <output id="frequency-value" for="frequency">100 МГц</output></label><input id="frequency" type="range" min="50" max="300" step="10" value="100"><div class="range-labels"><span>50 МГц</span><span>300 МГц</span></div></div><div class="reading"><span>ДЛИНА ВОЛНЫ</span><strong id="wavelength">3,00 м</strong></div><div class="reading"><span>ПЕРИОД</span><strong id="period">10,00 нс</strong></div></div>
+      <p class="model-note">Показан пространственный профиль поля, а не движение частиц. Амплитуда условная и постоянная. Используем c ≈ 3 · 10⁸ м/с; 1 МГц = 10⁶ Гц, 1 нс = 10⁻⁹ с.</p>
+    </section>
+
+    <section class="wrap section" id="examples"><p class="eyebrow">03 / В ПОВСЕДНЕВНОЙ ЖИЗНИ</p><h2>Одна природа — разные возможности.</h2><p class="muted">В этом порядке частота растёт, а длина волны уменьшается.</p><div class="spectrum" aria-label="Радиоволны, микроволны, инфракрасное излучение, видимый свет, ультрафиолет, рентгеновское и гамма-излучение"><span>Радио</span><span>Микро</span><span>ИК</span><span>Свет</span><span>УФ</span><span>Рентген</span><span>Гамма</span></div><div class="examples"><article><span>↗</span><h3>Связь</h3><p>Радио, телевидение, мобильная связь и Wi-Fi передают информацию с помощью электромагнитных волн.</p></article><article><span>✦</span><h3>Свет и тепло</h3><p>Видимый свет помогает нам видеть, а инфракрасное излучение используется в тепловизорах и пультах управления.</p></article><article><span>⊕</span><h3>Медицина</h3><p>Рентгеновское излучение позволяет получать изображения внутренних структур организма.</p></article></div></section>
+
+    <section class="wrap quiz section"><p class="eyebrow">04 / ПРОВЕРЬ СЕБЯ</p><h2>Частоту увеличили в 2 раза.</h2><p>Что произойдёт с длиной электромагнитной волны в вакууме?</p><div class="answers"><button type="button" data-correct="false">Увеличится в 2 раза</button><button type="button" data-correct="true">Уменьшится в 2 раза</button><button type="button" data-correct="false">Не изменится</button></div><p id="quiz-result" role="status">Выбери ответ.</p></section>
+  </main>
+  <footer class="wrap"><strong>∿ WAVE LAB</strong><span>Электромагнитные колебания и волны · Учебный проект</span><a href="#home">Наверх ↑</a></footer>
+</body>
+</html>
